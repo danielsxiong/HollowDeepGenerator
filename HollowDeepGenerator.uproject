@@ -1,0 +1,9 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.9",
+	"Category": "Games",
+	"Description": "Explore a seeded mansion.",
+	"Modules": [
+		{ "Name": "HollowDeepGenerator", "Type": "Runtime", "LoadingPhase": "Default" }
+	]
+}

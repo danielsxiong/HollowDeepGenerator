@@ -1,0 +1,14 @@
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/.vs/
+/.idea/
+*.sln
+*.slnx
+*.VC.db
+*.user
+.DS_Store
+__pycache__/
+node_modules/
